@@ -4,3 +4,5 @@
 * itv4
 * citv
 * itvbe
+
+ITV Encore - unknown
