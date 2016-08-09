@@ -4,5 +4,8 @@
 * nowtv
 * android
 * samsung
+* SamsungTv
+* NowTV
+* CTV
 * ps3
 * youview
