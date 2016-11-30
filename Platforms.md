@@ -8,3 +8,9 @@
 * CTV
 * ps3
 * youview
+* amazonfiretv
+* browser
+* freeview
+* xbox
+* lg
+* youviewsony
