@@ -1,0 +1,19 @@
+````javascript
+[
+  "ad",
+  "aes",
+  "audio-description",
+  "bbts",
+  "clearkey",
+  "dvb-dash",
+  "fairplay",
+  "fairplay-download",
+  "hls",
+  "inband-webvtt",
+  "mpeg-dash",
+  "outband-ttml",
+  "playready",
+  "rtmpe",
+  "subs-ttml"
+]
+````
