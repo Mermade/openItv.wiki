@@ -1,3 +1,5 @@
+# Mercury Platforms
+
 * dotcom
 * mobile
 * freesat
@@ -8,9 +10,16 @@
 * CTV
 * ps3
 * youview
+
+# ITV Hub platforms
+
 * amazonfiretv
 * browser
+* freesat
 * freeview
+* nowtv
 * xbox
 * lg
+* youview
 * youviewsony
+* samsung
