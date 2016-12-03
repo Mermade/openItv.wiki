@@ -36,3 +36,11 @@ The `mm3u8` download URL can be obtained by appending the `Playlist.Video.Base` 
 ````
 
 The download URL will only be valid for a short period of time, 24 hours in the example above.
+
+The programme can be downloaded using an `ffmpeg` command-line such as:
+
+`ffmpeg -protocol_whitelist crypto -i {url] {outfile}`
+
+And post-processed into an `mp4` file using
+
+`ffmpeg -i {inputfile.ts} -vcodec copy -acodec copy {outfile.mp4}`
