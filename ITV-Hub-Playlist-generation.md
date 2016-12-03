@@ -1,8 +1,8 @@
-* Your productionId should be in the format `1_9855_0061.001`
+* Your `productionId` should be in the format `1_9855_0061.001`
 * The playlist URL will be `http://old-origin-api.itv.com/playlist/itvonline/{platformId}/{productionId}`
-* The platformId should be one of:
-** Android
-** Samsung
+* The `platformId` should be one of:
+1. Android
+2. Samsung
 * You will need to supply a custom HTTP header `hmac` containing a computed token:
 
 ## Steps to calculate the `hmac` header token
