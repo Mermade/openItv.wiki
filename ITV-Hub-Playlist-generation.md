@@ -9,8 +9,8 @@
 
 1. Create a string
 2. Set the string to the appropriate `salt` value for your platformId
-2.1 Android: `eKoShKddidoeAn`
-2.2 Samsung: `aeaKuegnnadnau`
+2.1. Android: `eKoShKddidoeAn`
+2.2. Samsung: `aeaKuegnnadnau`
 3. Append the productionId in the format `1/9855/0061#001`
 4. Take the SHA1 value of the string
 5. Convert to hexadecimal
