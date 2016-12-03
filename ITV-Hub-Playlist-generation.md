@@ -8,7 +8,7 @@
 ## Steps to calculate the `hmac` header token
 
 1. Create a string
-2. Set the string to the appropriate `salt` value for your platformId
+2. Set the string to the appropriate [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) value for your platformId
   1. Android: `eKoShKddidoeAn`
   2. Samsung: `aeaKuegnnadnau`
 3. Append the `productionId` in the format `1/9855/0061#001`
