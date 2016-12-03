@@ -1,5 +1,9 @@
 # Welcome to the openItv wiki!
 
+## New!
+
+[ITV Hub Playlist Generation](ITV-Hub-Playlist-Generation)
+
 ## Swagger (Open API) specifications for the ITV Hub and Mercury APIs
 
 * [Swagger UI](http://mermade.github.io/swagger/index.html?url=https://raw.githubusercontent.com/Mermade/openItv/master/swagger.json)
