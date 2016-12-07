@@ -5,5 +5,5 @@
 * citv
 * itvbe
 
-ITV Encore - unknown
-The Store - unknown
+* ITV Encore - unknown
+* The Store - unknown
