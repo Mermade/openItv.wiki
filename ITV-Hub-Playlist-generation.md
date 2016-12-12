@@ -1,4 +1,4 @@
-Accessing `http://old-origin-api.itv.com/playlist/itvonline/samsung/1_9855_0061.001` for example produces the error: `Missing token`.
+Accessing http://old-origin-api.itv.com/playlist/itvonline/samsung/1_9855_0061.001 for example produces the error: `Missing token`.
 
 * Your `productionId` should be in the format `1_9855_0061.001`
 * The playlist URL will be `http://old-origin-api.itv.com/playlist/itvonline/{platformId}/{productionId}`
