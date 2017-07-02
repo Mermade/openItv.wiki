@@ -2,7 +2,8 @@
 
 ## New!
 
-[ITV Hub Playlist Generation](ITV-Hub-Playlist-Generation)
+* [ITV Discovery APIs Documentation](http://io.itv.com/fnord/published/index.html)
+* [ITV Hub Playlist Generation](ITV-Hub-Playlist-Generation)
 
 ## Swagger (Open API) specifications for the ITV Hub and Mercury APIs
 
